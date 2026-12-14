@@ -1,0 +1,11 @@
+# Local BFF. Provide real values through the operator's protected environment.
+NPOS_ORIGIN=https://localhost:4443
+NPOS_SUPABASE_URL=http://127.0.0.1:56321
+NPOS_PUBLIC_KEY=
+NPOS_STORE_HOST=127.0.0.1
+NPOS_STORE_PORT=56322
+NPOS_STORE_PASSWORD=
+NPOS_KEYRING=
+NPOS_KEY_VERSION=
+NPOS_TLS_KEY=
+NPOS_TLS_CERT=

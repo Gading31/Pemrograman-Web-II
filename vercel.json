@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "node scripts/build-public.mjs",
+  "outputDirectory": "public-site"
+}

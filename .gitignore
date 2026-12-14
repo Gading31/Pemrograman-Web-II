@@ -1,0 +1,12 @@
+public-site/
+node_modules/
+backend/node_modules/
+.vercel/
+.env
+.env.*
+artifacts/
+.backups/
+*.log
+*.zip
+*.dump
+*.sql.gz

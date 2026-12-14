@@ -1,0 +1,30 @@
+# Local/disposable development stack only. No cloud project is linked here.
+project_id = "nusantara-pos-backend-foundation"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+
+[db.migrations]
+enabled = true
+schema_paths = ["./migrations/*.sql"]
+
+[db.seed]
+enabled = false
+
+[auth]
+enabled = true
+enable_signup = false
+enable_anonymous_sign_ins = false
+site_url = "https://localhost:4443"
+jwt_expiry = 900
+
+[auth.email]
+enable = true

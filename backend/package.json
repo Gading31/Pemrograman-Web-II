@@ -1,0 +1,8 @@
+{
+  "name": "nusantara-pos-backend",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node server/serve.mjs", "test": "node --test tests/*.test.mjs" },
+  "dependencies": { "pg": "^8.16.3" }
+}

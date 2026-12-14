@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Ruang Kerja · Nusantara POS</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/workspace.css">
+<script type="module" src="/workspace.js"></script></head>
+<body>
+<header><a href="#workspace" class="brand"><img src="/favicon.svg" alt="" width="34" height="34">Nusantara POS</a><span class="badge">Ruang kerja backend</span><button type="button" id="theme">Tema</button></header>
+<main>
+<p role="status" id="notice" aria-live="polite"></p>
+<section id="login" class="panel narrow" hidden><h1>Masuk ke ruang kerja</h1><form id="credentials"><label>Email akun<input name="email" type="email" autocomplete="username" required></label><label>Kata sandi<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Masuk</button></form></section>
+<section id="session" hidden><div class="identity"><strong id="profile"></strong><label>Penugasan aktif<select id="assignments"></select></label><button id="logout">Keluar</button></div>
+<nav id="nav" aria-label="Modul ruang kerja"></nav><section class="panel" id="module" aria-busy="false" tabindex="-1"><h1 id="title">Ruang kerja</h1><div id="content"></div></section></section>
+<button id="retry" hidden>Coba lagi</button> <button id="leave" hidden>Keluar dari sesi</button>
+</main><dialog id="dialog"><form method="dialog"><button aria-label="Tutup dialog">Tutup</button></form><div id="dialog-content"></div></dialog>
+</body></html>
